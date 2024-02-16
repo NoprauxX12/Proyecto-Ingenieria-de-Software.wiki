@@ -11,6 +11,8 @@
 >>> **Yo como cliente o freelancer, quiero poder ver la página inicial para poder buscar servicios como cliente o poder postear mis servicios como freelancer**
 >>>># Historias de usuarios
 >>>>>* **Yo como cliente quisiera poder buscar freelancers dentro de la aplicación y que me aparezcan resultados en mi ciudad**
+>>>>>* **Yo como freelancer, quiero poder postear mis servicios además de fotos de mis trabajos para que los clientes puedan ver y contratar mis servicios**
+>>>>>* **Yo como cliente deseo cuando haga búsquedas de freelancer poder aplicar filtros para las búsquedas**
 
 >>#Épica #3
 >>> **Yo como cliente quiero poder publicar ofertas de trabajo a través de la aplicación para que los freelancers puedan aplicar a ellas**
@@ -33,7 +35,7 @@
 >>>># Historias de usuarios
 
 >>#Épica #8
->>> **Yo como cliente deseo cuando haga búsquedas de freelancer poder aplicar filtros para las búsquedas**
+>>> 
 >>>># Historias de usuarios
 
 
