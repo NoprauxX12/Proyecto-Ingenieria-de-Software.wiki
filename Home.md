@@ -1,41 +1,40 @@
-># User's Stories
+># Historias de usuarios
 
->># Epic #1
->>> **As a user, I need to be able to sign up on the webside as a freelancer or client for giving or receiving services** 
->>>># User's Stories
->>>>>* **As a freelancer, I need to be able to sign up on the app with my name, e-mail, cellphone number, password, birth date, profession, academic information, description, department, city and profile picture**
->>>>>* **As a client, I need to be able to sign up on the app with my name, e-mail, cellphone number, birth date, department and city**
->>>>>* **As a client or freelancer I would like to be able to recover my password if I lose it**
+>># Épica #1
+>>> **Como usuario necesito poder registrarme en la web como freelancer o cliente para dar o recibir servicios**
+>>>># Historias de usuarios
+>>>>>* **Como freelancer, necesito poder registrarme en la aplicación con mi nombre, correo electrónico, número de celular, contraseña, fecha de nacimiento, profesión, información académica, descripción, departamento, ciudad y foto de perfil**
+>>>>>* **Como cliente, necesito poder registrarme en la aplicación con mi nombre, correo electrónico, número de celular, fecha de nacimiento, departamento y ciudad**
+>>>>>* **Como cliente o freelancer me gustaría poder recuperar mi contraseña si la pierdo**
 
->># Epic #2
+>># Épica #2
 >>> **Yo como cliente quisiera poder buscar freelancers dentro de la aplicación y que me aparezcan resultados en mi ciudad**
->>>># User's Stories
+>>>># Historias de usuarios
 
 
->># Epic #3
+>>#Épica #3
 >>> **Yo como cliente quiero poder publicar ofertas de trabajo a través de la aplicación para que los freelancers puedan aplicar a ellas**
->>>># User's Stories
+>>>># Historias de usuarios
 
->># Epic #4
+>>#Épica #4
 >>> **Yo como cliente quiero poder contactar a los freelancers a través de un chat y recibir notificaciones cuando me respondan**
->>>># User's Stories
+>>>># Historias de usuarios
 
->># Epic #5
->>> **Yo como cliente quejo recibir notificaciones de los freelancers que apliquen a las ofertas de trabajo que haya publicado yo previamente**
->>>># User's Stories
+>>#Épica #5
+>>> **Yo como cliente quejo recibir notificaciones de los freelancers que aplican a las ofertas de trabajo que haya publicado yo previamente**
+>>>># Historias de usuarios
 
->># Epic #6
->>> **Yo como cliente quiero poder dar click a un freelancer que haya buscado y que me aparezca el perfil de este para ver su descripción y trabajos previos**
->>>># User's Stories
+>>#Épica #6
+>>> **Yo como cliente quiero poder dar clic a un freelancer que haya buscado y que me aparezca el perfil de este para ver su descripción y trabajos previos**
+>>>># Historias de usuarios
 
->># Epic #7
+>>#Épica #7
 >>> **Yo como cliente deseo poder después de registrarme en la aplicación editar mi perfil poniendo descripción, foto de perfil, etc**
->>>># User's Stories
+>>>># Historias de usuarios
 
->># Epic #8
->>> **Yo como cliente deseo cuando haga búsquedas de freelancer poder aplicar filtros para las búsquedas**
->>>># User's Stories
-
+>>#Épica #8
+>>> **Yo como cliente deseo cuando haga búsquedas de freelancer poder aplicar filtros para las búsquedas**
+>>>># Historias de usuarios
 
 
 
