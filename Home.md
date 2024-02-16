@@ -8,7 +8,7 @@
 >>>>>* **Como cliente o freelancer me gustaría poder recuperar mi contraseña si la pierdo**
 
 >># Épica #2
->>> **Yo como cliente o freelancer, quiero poder ver la página inicial como para poder buscar servicios como cliente o poder postear mis servicios como freelancer**
+>>> **Yo como cliente o freelancer, quiero poder ver la página inicial para poder buscar servicios como cliente o poder postear mis servicios como freelancer**
 >>>># Historias de usuarios
 >>>>>* **Yo como cliente quisiera poder buscar freelancers dentro de la aplicación y que me aparezcan resultados en mi ciudad**
 
